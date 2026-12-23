@@ -83,7 +83,7 @@ cd sim/standalone
 python3 -m http.server 8765
 ```
 
-Open `tdvt_hybrid_showcase.html`. These pages are illustrations, not the
+Open `tdvt_atlas.html`. These pages are illustrations, not the
 verification suite.
 
 ## Repository map

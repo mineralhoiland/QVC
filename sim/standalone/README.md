@@ -1,48 +1,5 @@
 # Standalone simulation suites
 
-## TDVT Hybrid Showcase (`tdvt_hybrid_showcase.html`)
-
-**Open the file in a browser — no localhost.** Classic UMD Three.js in `vendor-umd/` (same `file://` path as the processor chip). Default **524,288** additive GPU points (slider to 1,048,576). Planetarium cabinet UI (Cormorant / Figtree / ivory–gold), not the neon HUD and not the clay chip.
-
-Eight particle families share one vertex shader. Gallery I is the full orrery; II–IX isolate a mechanic. **Overlay chips** add/remove families; **Stacked** vs **Cabinet** control spatial layout. **Listening** is a 16-step Φ₀ sequencer tuned to locked parameters:
-
-- **f₀** scales with **g₀** (democratic coupling); **4f₀** bright partial is the Spec(\(G\)) antenna arpeggio
-- **Register** arpeggio: just-intonation cluster \([4,1,5/4,3/2,9/8,\ldots]\) f₀; island toms on pentamer bits
-- **SSH** arpeggio: eight scale degrees walk with soliton; snare on soliton site; hat every 16th
-- **Hopf** dyad: θ beat at **π/(2N)**; **Horizon** dual arpeggio with Doppler detune from **v_s/κ**
-- **Cavity** arpeggio gated by **A\***; **E_vac/g₀** ratio as coincidence bell (not a detection claim)
-- **Helix** staccato **Φ₀** plucks + kick on quarters; **Torsion** saw stabs ∝ **α_T Q**
-- **Kick** = clock; **clap** on active coupling identities; **Arpeggio** slider scales note/perc level
-
-Locked couplings when overlays combine:
-
-- Helix ∩ SSH — soliton snaps to 16ths
-- SSH ∩ Register — soliton writes island \(i \bmod 5\)
-- Horizon ∩ Cavity — Doppler stretches cavity partials
-- Cavity ∩ Register — DCE \(A^\star\) gates the bright \(4f_0\) bit
-- Hopf ∩ Lattice — linking delay beats BCC tubes
-- Register ∩ Torsion — Helmert word on the torsion stream
-
-L3 ontology stays off.
-
-| Gallery | Particles | Physics |
-|---------|-----------|---------|
-| I Orrery | all eight families | spatial cabinet of the processor branch + analogue spacetime |
-| II Hopf S³ | stereographic \(\pi(z_1,z_2)\) | linking / \(Q_H=1/N\) |
-| III Hopfion lattice | BCC tubes + filaments | 5 Goldstones; FeGe is a later module |
-| IV Acoustic horizon | Unruh–Visser \(v_s=\kappa/(2\pi r)\) | \(T^\star=118.7\) mK Schwinger, **not** Hawking duality |
-| V Josephson cavity | TE standing wave | DCE self-limit \(A^\star/A_c^{\mathrm{fold}}=0.9117\); \(E_{\mathrm{vac}}/h\approx 31.1\) GHz is a **coincidence** with 32 GHz bolometers |
-| VI SSH solitons | dimerized chain | adiabatic shuttle; dump is the falsifier; \(\theta=\pi/(2N)\) abelian |
-| VII Dark register | pentamer \(N=5\) | \(\lambda_{\max}=4g_0\), four-fold Helmert dark; CS \(N\) moves \(\theta\)/Hall only |
-| VIII Flux helix | WC helix, \(R=50\) nm | \(\Phi_0\) beads; TA phonons \(\neq\) gravitons |
-| IX Torsion analogue | \(S^r\sim\alpha_T Q/r^2\) | H-TEGR1 open; Einstein not claimed |
-
-Double-click `tdvt_hybrid_showcase.html`. Click **Enable listening** once. Keys: `1–9` galleries, `H` hide plaque, `M` mute, space pause.
-
-Locked: \((r,R)=(8,50)\) nm, \(F=0.58068\), \(E_{\mathrm{vac}}=0.1287\) meV, \(g_0=0.0982\) meV, \(\lambda^\star=0.7628\), \(\lambda_{\mathrm{fold}}=0.8475\), \(A^\star/A_c=0.9117\).
-
----
-
 ## TDVT Astrophysical Cosmos (`tdvt_astro_cosmos.html`)
 
 Three-tab **cinematic** GPU environment (not a lab overlay). Full-viewport Painlevé-style Schwarzschild geodesics, volumetric Keplerian disk, dipole magnetosphere, and SGR pair fireball. Instruments are a side console; hide it for a clean view.
@@ -126,22 +83,6 @@ python3 -m http.server 8765
 ```
 
 Orbit drag · scroll zoom · sliders · presets · Nucleate / Reverse ŝ · live plots.
-
----
-
-## TDVT Processor Chip (`tdvt_processor_chip.html`)
-
-Open the file in a browser — **no localhost**. Classic UMD Three.js lives in `vendor-umd/` (ES modules are what failed on `file://`). Clay/copper instrument UI, not the neon HUD. Web Audio maps Spec(G), the SSH grain, DCE limiter, Q_H subharmonic, and hopfion beating into a live FFT.
-
-| View | Analog |
-|------|--------|
-| Register | Bright partial at 4f₀, four darks at f₀ (stereo) |
-| Shuttle | Bandpass grain, panned with the soliton |
-| Gate | Limited subharmonic ∝ min(A, A*) |
-| Memory | Linked two-tone beat if FeGe is on |
-| Clock | Φ₀ clicks; fold as low-pass cutoff ∝ Δ |
-
-Double-click `tdvt_processor_chip.html`. Click **Enable listening** once (browser policy). Keep `vendor-umd/three.min.js` and `OrbitControls.js` beside the HTML.
 
 ---
 

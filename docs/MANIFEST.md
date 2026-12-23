@@ -18,7 +18,6 @@ Compiled 8 September 2026 for the private GitHub repository `mineralhoiland/QVC`
 | `structures/` | `QVCCursor/TEVC_structures/` | CC BY 4.0 |
 | `sim/` | `sim-suites/` (no `node_modules`) + `QVCCompute/web/tdvt3d/` | MIT |
 | `docs/compute-notes/` | `QVCCompute/docs/` | CC BY 4.0 |
-| `docs/companions/QVC_TDVT_Convergence_Hypotheses.tex` | `QVCCursor/tex/` | CC BY 4.0 |
 
 VTK/PVD GPE replay dumps from `QVCCompute/output/crystal_suite/` are omitted
 (size). CIF/JSON reports are kept under `verification/`.
